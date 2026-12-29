@@ -1,0 +1,29 @@
+[
+  {
+    "Name": "Minimalny",
+    "English": "Minimal",
+    "Compact": false,
+    "Extensions": false,
+    "Thumbnails": true,
+    "Checkboxes": false,
+    "Status": false
+  },
+  {
+    "Name": "Szczegółowy",
+    "English": "Detailed",
+    "Compact": true,
+    "Extensions": true,
+    "Thumbnails": false,
+    "Checkboxes": false,
+    "Status": true
+  },
+  {
+    "Name": "Multimedia",
+    "English": "Media",
+    "Compact": false,
+    "Extensions": true,
+    "Thumbnails": true,
+    "Checkboxes": true,
+    "Status": true
+  }
+]
