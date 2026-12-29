@@ -2,6 +2,130 @@
   "schema": 2,
   "packs": [
     {
+      "id": "kitty-flower",
+      "name": "Kitty Flower",
+      "author": "Clnxy",
+      "version": "1.0",
+      "description": "Kwiaty wiśni na tle błękitnego nieba częściowo przysłaniają różowy zegar. Szklany kalendarz i notatka zajmują prawą stronę pulpitu.",
+      "contains": [
+        "Tapeta Cherry Blossoms and Blue Sky · Anders Jildén",
+        "Zegar 12-godzinny Georgia Italic z efektem głębi",
+        "Szklany kalendarz, notatka i Spotify",
+        "Różowy pasek menu i pasek Clnxy z Launchpadem",
+        "Kursory Hello Kitty",
+        "Pastelowe tło Eksploratora"
+      ],
+      "previews": {
+        "explorer": "packs/kitty-flower/exp.png",
+        "desktop": "packs/kitty-flower/main.png",
+        "cursor": null
+      },
+      "wallpaper": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/anders-jilden-O85h02qZ24w-unsplash.jpg",
+      "wallpaperSha256": "EB8601F297666225EC50C4F52CA244E33C4623E1E409DCD4619D4CBEEF1B7067",
+      "cursorId": "hello-kitty",
+      "cursorVersion": "1.0",
+      "explorer": {
+        "dark": {
+          "transparency": 51,
+          "color": "#FF8FA6"
+        },
+        "light": {
+          "transparency": 22,
+          "color": "#F5F7FC"
+        }
+      },
+      "dock": {
+        "dots": false,
+        "color": "#D89DB2",
+        "theme": "Tint",
+        "launchpad": true
+      },
+      "widgets": [
+        {
+          "id": "clock-digital",
+          "x": 0.3006872852233677,
+          "y": 0.18377155781735935,
+          "scale": 270,
+          "color": "#FF8B97",
+          "glass": false,
+          "transparency": 35,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "DepthEnabled": true,
+          "DepthThreshold": 6,
+          "DepthSoftness": 6,
+          "DepthRevision": 2,
+          "DepthHorizon": true,
+          "HorizonOffset": 31,
+          "TwelveHour": true,
+          "font": 4,
+          "clockLabel": "Welcome to Clnxy"
+        },
+        {
+          "id": "note",
+          "x": 0.9812087482174182,
+          "y": 0.4612204418635218,
+          "scale": 111,
+          "color": "#FF3285",
+          "glass": true,
+          "transparency": 35,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "noteWidth": 302,
+          "noteHeight": 219,
+          "noteLines": true,
+          "noteTextColor": "#FFFFFF",
+          "noteTitle": "Clnxy",
+          "noteContent": "Zostaw Suba!\r\nPobierz Clnxy\r\nObczaj inne filmy\r\n  I Social Media!\r\n"
+        },
+        {
+          "id": "spotify",
+          "x": 0.4967948717948718,
+          "y": 0.9197002141327623,
+          "scale": 100,
+          "color": "#E6A2B4",
+          "glass": true,
+          "transparency": 31,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "menu-bar",
+          "x": 0,
+          "y": 0,
+          "scale": 119,
+          "color": "#FFB5C9",
+          "glass": false,
+          "transparency": 6,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "barEdge": 0,
+          "hideBarBackground": false
+        },
+        {
+          "id": "calendar",
+          "x": 0.9815664716562437,
+          "y": 0.0589622641509434,
+          "scale": 149,
+          "color": "#FF766D",
+          "glass": true,
+          "transparency": 25,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        }
+      ]
+    },
+    {
       "id": "glassy-mac",
       "name": "Glassy Mac",
       "author": "Clnxy",
