@@ -2,6 +2,170 @@
   "schema": 2,
   "packs": [
     {
+      "id": "glassy-mac",
+      "name": "Glassy Mac",
+      "author": "Clnxy",
+      "version": "1.0",
+      "description": "Nocne wydmy przesłaniają cyfry zegara. Szklane widżety i błękitne tło Eksploratora dopełniają pulpit w stylu macOS.",
+      "contains": [
+        "Tapeta z wydmami · Mike Iukhtenko",
+        "Zegar z efektem głębi i napisem Welcome to Clnxy",
+        "Notatka, kalendarz i Spotify",
+        "Wskaźniki CPU, RAM i GPU",
+        "Przezroczysty pasek menu",
+        "Szklany pasek Clnxy z Launchpadem",
+        "Kursory Windows 7 Evo OS Medium Light Blue Edit",
+        "Akrylowe tło Eksploratora"
+      ],
+      "previews": {
+        "explorer": "packs/glassy-mac/exp.png",
+        "cursor": null,
+        "desktop": "packs/glassy-mac/main.png"
+      },
+      "wallpaper": "packs/glassy-mac/dunes.jpg",
+      "wallpaperSha256": "6136772A535DCE24ADF59D77D1AC91414333F240A20D87E0D4CA1C668BE73BC4",
+      "cursorId": "full-colored-evo-7-med-light-bl",
+      "cursorVersion": "1.0",
+      "explorer": {
+        "dark": {
+          "transparency": 80,
+          "color": "#728DBB"
+        },
+        "light": {
+          "transparency": 22,
+          "color": "#F5F7FC"
+        }
+      },
+      "dock": {
+        "dots": false,
+        "color": "#F66959",
+        "launchpad": true,
+        "theme": "Glass"
+      },
+      "widgets": [
+        {
+          "id": "clock-digital",
+          "x": 0.4898148148148148,
+          "y": 0.11399371069182392,
+          "scale": 300,
+          "color": "#FFFFFF",
+          "glass": true,
+          "transparency": 67,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "DepthEnabled": true,
+          "DepthThreshold": 6,
+          "DepthSoftness": 6,
+          "DepthRevision": 2,
+          "DepthHorizon": true,
+          "HorizonOffset": 31,
+          "font": 6,
+          "clockLabel": "Welcome to Clnxy"
+        },
+        {
+          "id": "note",
+          "x": 0.006180164145159696,
+          "y": 0.05854870894122427,
+          "scale": 111,
+          "color": "#FF3285",
+          "glass": true,
+          "transparency": 35,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "noteWidth": 272,
+          "noteHeight": 219,
+          "noteLines": true,
+          "noteTextColor": "#FFFFFF",
+          "noteTitle": "Clnxy",
+          "noteContent": "Zostaw Suba!\r\nPobierz Clnxy\r\nObczaj inne filmy\r\n  I Social Media!\r\n"
+        },
+        {
+          "id": "cpu",
+          "x": 0.0029411764705882353,
+          "y": 0.43953488372093025,
+          "scale": 100,
+          "color": "#DE2766",
+          "glass": true,
+          "transparency": 51,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "ram",
+          "x": 0.0035294117647058825,
+          "y": 0.7046511627906977,
+          "scale": 100,
+          "color": "#DEA0A0",
+          "glass": true,
+          "transparency": 53,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 3,
+          "seconds": false
+        },
+        {
+          "id": "gpu",
+          "x": 0.0035294117647058825,
+          "y": 0.9767441860465116,
+          "scale": 100,
+          "color": "#A0A0A0",
+          "glass": true,
+          "transparency": 50,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "spotify",
+          "x": 0.5025641025641026,
+          "y": 0.9164882226980728,
+          "scale": 100,
+          "color": "#3250B4",
+          "glass": true,
+          "transparency": 37,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "menu-bar",
+          "x": 0,
+          "y": 0,
+          "scale": 119,
+          "color": "#FE85A0",
+          "glass": true,
+          "transparency": 0,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "barEdge": 0,
+          "hideBarBackground": true
+        },
+        {
+          "id": "calendar",
+          "x": 0.9812428680106504,
+          "y": 0.9827193315609571,
+          "scale": 106,
+          "color": "#303030",
+          "glass": true,
+          "transparency": 50,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        }
+      ]
+    },
+    {
       "id": "blue-coast",
       "name": "Blue Coast",
       "author": "Clnxy",
