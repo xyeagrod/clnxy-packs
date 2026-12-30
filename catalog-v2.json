@@ -2,6 +2,125 @@
   "schema": 2,
   "packs": [
     {
+      "id": "green-peace",
+      "name": "Green Peace",
+      "author": "Clnxy",
+      "version": "1.0",
+      "description": "Światło przebija się przez korony drzew i odbija w leśnym strumieniu. Zielony zegar wtapia się w liście, a szklane widżety zostawiają widok na wodę.",
+      "contains": [
+        "Tapeta Forest Stream · Nils Leonhardt",
+        "Gradientowy zegar Bahnschrift z efektem głębi",
+        "Szklany kalendarz, wskaźnik RAM i Spotify",
+        "Przezroczysty pasek menu i szklany pasek Clnxy",
+        "Kursory Anathema Light Green and Yellow",
+        "Zielone tło Eksploratora"
+      ],
+      "previews": {
+        "explorer": "packs/green-peace/exp.png",
+        "cursor": null,
+        "desktop": "packs/green-peace/main.png"
+      },
+      "wallpaper": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/nils-leonhardt-Tss1uOMczDg-unsplash.jpg",
+      "wallpaperSha256": "D70BB7CC818C81062D7E6773047319B9CACE073B43CC4F535900E8261103FB66",
+      "cursorId": "anathema-light-green-yellow-1",
+      "cursorVersion": "1.0",
+      "explorer": {
+        "dark": {
+          "transparency": 92,
+          "color": "#3DDC84"
+        },
+        "light": {
+          "transparency": 22,
+          "color": "#F5F7FC"
+        }
+      },
+      "dock": {
+        "dots": false,
+        "color": "#F66959",
+        "launchpad": true,
+        "theme": "Glass"
+      },
+      "widgets": [
+        {
+          "id": "clock-digital",
+          "x": 0.344484269215452,
+          "y": 0.47054813299839193,
+          "scale": 327,
+          "color": "#96FF04",
+          "glass": false,
+          "transparency": 37,
+          "gradient": true,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "DepthEnabled": true,
+          "DepthThreshold": 42,
+          "DepthSoftness": 6,
+          "DepthRevision": 2,
+          "DepthHorizon": false,
+          "HorizonOffset": 31,
+          "font": 2,
+          "clockLabel": null
+        },
+        {
+          "id": "ram",
+          "x": 0.3241176470588235,
+          "y": 0.9965116279069768,
+          "scale": 100,
+          "color": "#DEA0A0",
+          "glass": true,
+          "transparency": 90,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 3,
+          "seconds": false,
+          "ramInGigabytes": false,
+          "ramShowAvailable": false
+        },
+        {
+          "id": "spotify",
+          "x": 0.49935897435897436,
+          "y": 0.9229122055674518,
+          "scale": 100,
+          "color": "#3250B4",
+          "glass": true,
+          "transparency": 90,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "menu-bar",
+          "x": 0,
+          "y": 0,
+          "scale": 119,
+          "color": "#FE85A0",
+          "glass": true,
+          "transparency": 0,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "barEdge": 0,
+          "hideBarBackground": true
+        },
+        {
+          "id": "calendar",
+          "x": 0.9941037735849056,
+          "y": 0.05841121495327103,
+          "scale": 100,
+          "color": "#303030",
+          "glass": true,
+          "transparency": 50,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        }
+      ]
+    },
+    {
       "id": "blood-moon",
       "name": "Blood Moon",
       "author": "Clnxy",
