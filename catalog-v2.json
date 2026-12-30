@@ -2,6 +2,171 @@
   "schema": 2,
   "packs": [
     {
+      "id": "blood-moon",
+      "name": "Blood Moon",
+      "author": "Clnxy",
+      "version": "1.0",
+      "description": "Czerwony Księżyc przesłania dolną część zegara. Po lewej stronie widać kalendarz i notatkę, po prawej trzy przygaszone wskaźniki wydajności.",
+      "contains": [
+        "Tapeta Red Moon in a Dark Sky · Victor Kallenbach",
+        "Czerwony zegar Impact z efektem głębi",
+        "Kalendarz, notatka bez linii i Spotify",
+        "Wskaźniki RAM, GPU i CPU w procentach",
+        "Czarno-czerwony pasek menu i czarny pasek Clnxy",
+        "Animowane kursory Black Red",
+        "Przezroczyste tło Eksploratora w trybie ciemnym"
+      ],
+      "previews": {
+        "explorer": "packs/blood-moon/exp.png",
+        "cursor": null,
+        "desktop": "packs/blood-moon/main.png"
+      },
+      "wallpaper": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/victor-kallenbach-84HandHCrdw-unsplash.jpg",
+      "wallpaperSha256": "2E9E4C44909AA99C31C68F4B1937E5365C1550CAF9209F2D0C20FBE588AC4D4A",
+      "cursorId": "black-red",
+      "cursorVersion": "1.0",
+      "explorer": {
+        "dark": {
+          "transparency": 100,
+          "color": "#000000"
+        },
+        "light": {
+          "transparency": 22,
+          "color": "#F5F7FC"
+        }
+      },
+      "dock": {
+        "dots": false,
+        "color": "#000000",
+        "launchpad": true,
+        "theme": "Tint"
+      },
+      "widgets": [
+        {
+          "id": "clock-digital",
+          "x": 0.49461123941493457,
+          "y": 0.38297734896619184,
+          "scale": 129,
+          "color": "#FF0100",
+          "glass": false,
+          "transparency": 76,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "DepthEnabled": true,
+          "DepthThreshold": 39,
+          "DepthSoftness": 15,
+          "DepthRevision": 3,
+          "DepthHorizon": false,
+          "HorizonOffset": 31,
+          "font": 5,
+          "clockLabel": null
+        },
+        {
+          "id": "note",
+          "x": 0.31209828933056466,
+          "y": 0.677492203462738,
+          "scale": 111,
+          "color": "#010000",
+          "glass": false,
+          "transparency": 61,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "noteWidth": 272,
+          "noteHeight": 219,
+          "noteLines": false,
+          "noteTextColor": "#FFFFFF",
+          "noteTitle": "Clnxy",
+          "noteContent": "Zostaw Suba!\r\nPobierz Clnxy\r\nObczaj inne filmy\r\n  I Social Media!\r\n"
+        },
+        {
+          "id": "cpu",
+          "x": 0.7023529411764706,
+          "y": 0.7569767441860465,
+          "scale": 100,
+          "color": "#000000",
+          "glass": false,
+          "transparency": 60,
+          "gradient": true,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "ram",
+          "x": 0.6905882352941176,
+          "y": 0.32906976744186045,
+          "scale": 100,
+          "color": "#000700",
+          "glass": false,
+          "transparency": 69,
+          "gradient": true,
+          "smooth": true,
+          "refreshSeconds": 3,
+          "seconds": false,
+          "ramInGigabytes": false,
+          "ramShowAvailable": false
+        },
+        {
+          "id": "gpu",
+          "x": 0.7305882352941176,
+          "y": 0.5453488372093023,
+          "scale": 100,
+          "color": "#A0A0A0",
+          "glass": false,
+          "transparency": 71,
+          "gradient": true,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "spotify",
+          "x": 0.5,
+          "y": 0.9229122055674518,
+          "scale": 100,
+          "color": "#000000",
+          "glass": false,
+          "transparency": 67,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "menu-bar",
+          "x": 0,
+          "y": 0,
+          "scale": 100,
+          "color": "#FE0000",
+          "glass": false,
+          "transparency": 72,
+          "gradient": true,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "barEdge": 0,
+          "hideBarBackground": false
+        },
+        {
+          "id": "calendar",
+          "x": 0.2716099277291746,
+          "y": 0.37742119255601975,
+          "scale": 106,
+          "color": "#000201",
+          "glass": false,
+          "transparency": 70,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        }
+      ]
+    },
+    {
       "id": "golden-hour",
       "name": "Golden Hour",
       "author": "Clnxy",
