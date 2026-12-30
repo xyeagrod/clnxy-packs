@@ -2,6 +2,111 @@
   "schema": 2,
   "packs": [
     {
+      "id": "white-shadow",
+      "name": "White Shadow",
+      "author": "Clnxy",
+      "version": "1.0",
+      "description": "Czarne cyfry zegara chowają się za linią śniegu. Po prawej stronie samotnej sosny widać szklany kalendarz, a u dołu ciemny odtwarzacz i pasek Clnxy.",
+      "contains": [
+        "Tapeta Lone Pine in Snowy Fog · Cristina Gottardi",
+        "Zegar 24-godzinny z efektem głębi",
+        "Szklany kalendarz i ciemny odtwarzacz Spotify",
+        "Ciemny pasek menu i pasek Clnxy z Launchpadem",
+        "Kursory Black Pack",
+        "Grafitowe tło Eksploratora"
+      ],
+      "previews": {
+        "explorer": "packs/white-shadow/exp.png",
+        "cursor": null,
+        "desktop": "packs/white-shadow/main.png"
+      },
+      "wallpaper": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/cristina-gottardi-4L-AyDJM-yM-unsplash.jpg",
+      "wallpaperSha256": "876DA2177105973A3597C240448799898CB47A93C1379D68C66F05FE684D0B60",
+      "cursorId": "black-pack",
+      "cursorVersion": "1.0",
+      "explorer": {
+        "light": {
+          "transparency": 22,
+          "color": "#F5F7FC"
+        },
+        "dark": {
+          "transparency": 34,
+          "color": "#050608"
+        }
+      },
+      "dock": {
+        "launchpad": true,
+        "dots": false,
+        "color": "#131314",
+        "theme": "Tint"
+      },
+      "widgets": [
+        {
+          "id": "clock-digital",
+          "x": 0.24814814814814815,
+          "y": 0.42649371069182396,
+          "scale": 300,
+          "color": "#000000",
+          "glass": false,
+          "transparency": 29,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "DepthEnabled": true,
+          "DepthThreshold": 32,
+          "DepthSoftness": 13,
+          "DepthRevision": 5,
+          "DepthHorizon": true,
+          "HorizonOffset": 32,
+          "TwelveHour": false,
+          "font": 0,
+          "clockLabel": "Welcome to Clnxy"
+        },
+        {
+          "id": "spotify",
+          "x": 0.5012820512820513,
+          "y": 0.9250535331905781,
+          "scale": 100,
+          "color": "#000000",
+          "glass": false,
+          "transparency": 13,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "menu-bar",
+          "x": 0,
+          "y": 0,
+          "scale": 100,
+          "color": "#040200",
+          "glass": false,
+          "transparency": 20,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "barEdge": 0,
+          "hideBarBackground": false
+        },
+        {
+          "id": "calendar",
+          "x": 0.7601511981742107,
+          "y": 0.45456703380174707,
+          "scale": 106,
+          "color": "#C1C6C6",
+          "glass": true,
+          "transparency": 90,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        }
+      ]
+    },
+    {
       "id": "kitty-flower",
       "name": "Kitty Flower",
       "author": "Clnxy",
