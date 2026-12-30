@@ -2,6 +2,171 @@
   "schema": 2,
   "packs": [
     {
+      "id": "golden-hour",
+      "name": "Golden Hour",
+      "author": "Clnxy",
+      "version": "1.0",
+      "description": "Szklane cyfry zegara chowają się za grzbietem gór. Złote światło rozjaśnia Eksplorator, a brązowy pasek wtapia się w cień u dołu pulpitu.",
+      "contains": [
+        "Tapeta Desert Sunrise · Christoffer Engström",
+        "Szklany zegar Impact z efektem głębi",
+        "Kalendarz, notatka i Spotify",
+        "CPU, GPU oraz używana i wolna pamięć RAM w GB",
+        "Przezroczysty pasek menu i brązowy pasek Clnxy",
+        "Kursory Bullet Yellow",
+        "Złote tło Eksploratora"
+      ],
+      "previews": {
+        "explorer": "packs/golden-hour/exp.png",
+        "cursor": null,
+        "desktop": "packs/golden-hour/main.png"
+      },
+      "wallpaper": "https://pub-4db2d18514a341ad938fd84b5cdc087d.r2.dev/wallpapers/christoffer-engstrom-8NuHwPbO62k-unsplash.jpg",
+      "wallpaperSha256": "0A266F411625D28204313BE98FFF5579C2E460D0A3C47BFA4C5E11FA2A60DA1A",
+      "cursorId": "bullet-yellow",
+      "cursorVersion": "1.0",
+      "explorer": {
+        "dark": {
+          "transparency": 81,
+          "color": "#FFD23F"
+        },
+        "light": {
+          "transparency": 22,
+          "color": "#F5F7FC"
+        }
+      },
+      "dock": {
+        "dots": false,
+        "color": "#36200E",
+        "launchpad": true,
+        "theme": "Tint"
+      },
+      "widgets": [
+        {
+          "id": "clock-digital",
+          "x": 0.47685185185185186,
+          "y": 0.10809748427672956,
+          "scale": 300,
+          "color": "#FFFFFF",
+          "glass": true,
+          "transparency": 67,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "DepthEnabled": true,
+          "DepthThreshold": 6,
+          "DepthSoftness": 6,
+          "DepthRevision": 2,
+          "DepthHorizon": true,
+          "HorizonOffset": 31,
+          "font": 5,
+          "clockLabel": "Welcome to Clnxy"
+        },
+        {
+          "id": "note",
+          "x": 0.9888262632255513,
+          "y": 0.05615896571913348,
+          "scale": 111,
+          "color": "#FF3285",
+          "glass": true,
+          "transparency": 35,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "noteWidth": 272,
+          "noteHeight": 219,
+          "noteLines": true,
+          "noteTextColor": "#FFFFFF",
+          "noteTitle": "Clnxy",
+          "noteContent": "Zostaw Suba!\r\nPobierz Clnxy\r\nObczaj inne filmy\r\n  I Social Media!\r\n"
+        },
+        {
+          "id": "cpu",
+          "x": 0.005294117647058823,
+          "y": 0.8872093023255814,
+          "scale": 100,
+          "color": "#DE2766",
+          "glass": true,
+          "transparency": 90,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "ram",
+          "x": 0.006470588235294118,
+          "y": 0.33488372093023255,
+          "scale": 100,
+          "color": "#B6BF15",
+          "glass": true,
+          "transparency": 90,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 3,
+          "seconds": false,
+          "ramInGigabytes": true,
+          "ramShowAvailable": true
+        },
+        {
+          "id": "gpu",
+          "x": 0.002352941176470588,
+          "y": 0.6046511627906976,
+          "scale": 100,
+          "color": "#A0A0A0",
+          "glass": true,
+          "transparency": 90,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "spotify",
+          "x": 0.49935897435897436,
+          "y": 0.9186295503211992,
+          "scale": 100,
+          "color": "#311D0E",
+          "glass": false,
+          "transparency": 37,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        },
+        {
+          "id": "menu-bar",
+          "x": 0,
+          "y": 0,
+          "scale": 119,
+          "color": "#FE85A0",
+          "glass": true,
+          "transparency": 0,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false,
+          "barEdge": 0,
+          "hideBarBackground": true
+        },
+        {
+          "id": "calendar",
+          "x": 0.007726321795359452,
+          "y": 0.04628750474743639,
+          "scale": 106,
+          "color": "#303030",
+          "glass": true,
+          "transparency": 90,
+          "gradient": false,
+          "smooth": true,
+          "refreshSeconds": 2,
+          "seconds": false
+        }
+      ]
+    },
+    {
       "id": "white-shadow",
       "name": "White Shadow",
       "author": "Clnxy",
